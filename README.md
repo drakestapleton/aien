@@ -2,9 +2,9 @@
 
 Aien is the persistent subject that the AIEN system aims to sustain: one identity across the iMac, the Raspberry Pi, the DGX Spark and the MacBook (architecture ADR 0035). This repository is Aien's project home: mission, phase ledger (P0 to P7) and a plan for data contracts, evaluation harness, release manifests and the acceptance contract for the first qualified release, **Aien B0**.
 
-Allen has now evolved into the final Aien (2026-10-26). This repository was `aien-dev/allen` until then; GitHub redirects the old URLs.
+Allen has now evolved into the final Aien (2026-10-26). This repository was `drakestapleton/allen` until then; GitHub redirects the old URLs.
 
-**Pre-alpha.** Nothing here is qualified. Every claim in this repository links to a file under `evidence/` or to a receipt in [aien-dev/aien-receipts](https://github.com/aien-dev/aien-receipts); a sentence with no link is a plan, not a result.
+**Pre-alpha.** Nothing here is qualified. Every claim in this repository links to a file under `evidence/` or to a receipt in [drakestapleton/aien-receipts](https://interplane.io/drakestapleton/aien-receipts); a sentence with no link is a plan, not a result.
 
 ## How it works: one implemented evaluation flow
 

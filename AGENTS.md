@@ -1,4 +1,4 @@
-# Instructions for agents working in aien-dev/aien
+# Instructions for agents working in drakestapleton/aien
 
 Read before any edit, in this order:
 
